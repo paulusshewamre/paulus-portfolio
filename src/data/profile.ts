@@ -5,7 +5,6 @@ import type { ProfileData } from '../types/portfolio';
  * and résumé configuration.
  *
  * Remaining placeholders/unconfirmed items:
- * - `availability` (`[PLACEHOLDER: Availability]`)
  * - `socials[].href` (GitHub and LinkedIn URLs awaiting owner links — OQ-002)
  * - `resume.enabled` (remains `false` until verified PDF is supplied — OQ-006)
  */
@@ -16,7 +15,7 @@ export const profile: ProfileData = {
   heroIntro:
     "I'm a Software Engineering student at HiLCoE with experience in backend development, full-stack applications, and applied AI. Through professional internships, technical training, and independent projects, I've developed a foundation in software engineering, problem-solving, and machine learning. I'm passionate about building practical technology solutions and continuously expanding my engineering skills.",
   location: 'Addis Ababa, Ethiopia',
-  availability: '[PLACEHOLDER: Availability]',
+  availability: 'Full-Stack Development',
   currentFocus: [
     'Backend Engineering',
     'Full-Stack Development',

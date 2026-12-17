@@ -56,9 +56,9 @@ describe('Personal Portfolio SPA — Phase 5.1 Content & Behavior', () => {
       name: /current technical focus and academic background/i,
     });
     expect(within(focusAside).getByText('Backend Engineering')).toBeInTheDocument();
-    expect(within(focusAside).getByText('Full-Stack Development')).toBeInTheDocument();
+    expect(within(focusAside).getAllByText('Full-Stack Development')).toHaveLength(2);
     expect(within(focusAside).getByText('Applied AI & Machine Learning')).toBeInTheDocument();
-    expect(within(focusAside).getByText('[PLACEHOLDER: Availability]')).toBeInTheDocument();
+    expect(within(focusAside).queryByText('[PLACEHOLDER: Availability]')).not.toBeInTheDocument();
 
     expect(within(focusAside).queryByText(/A2SV/i)).not.toBeInTheDocument();
     expect(within(focusAside).queryByText(/Prodigy InfoTech/i)).not.toBeInTheDocument();
@@ -108,7 +108,7 @@ describe('Personal Portfolio SPA — Phase 5.1 Content & Behavior', () => {
     expect(within(aboutSection).getByText('French')).toBeInTheDocument();
   });
 
-  it('renders five non-featured projects with Crowdline, Financial Manager (C#/.NET), and balanced grid', () => {
+  it('renders five non-featured projects with Crowdline, Finance Manager, and balanced grid', () => {
     renderPortfolio();
 
     const projectsSection = screen.getByRole('region', { name: 'Selected Projects' });
@@ -120,13 +120,42 @@ describe('Personal Portfolio SPA — Phase 5.1 Content & Behavior', () => {
     expect(
       within(projectArticles[0]!).getByText('Crowdline — Event Ticketing Management System'),
     ).toBeInTheDocument();
+
+    const financeCard = projectArticles[1]!;
     expect(
-      within(projectArticles[1]!).getByText(
-        'Financial Manager — Income and Expense Management Application',
+      within(financeCard).getByText(
+        'Finance Manager — Full-Stack Personal Finance Management Application',
       ),
     ).toBeInTheDocument();
-    expect(within(projectArticles[1]!).getByText('C#')).toBeInTheDocument();
-    expect(within(projectArticles[1]!).getByText('.NET')).toBeInTheDocument();
+    expect(
+      within(financeCard).getByText(
+        /A full-stack personal finance management application built with Next\.js, React, TypeScript, and PostgreSQL\./i,
+      ),
+    ).toBeInTheDocument();
+    for (const tech of [
+      'Next.js 16',
+      'React 19',
+      'TypeScript',
+      'Prisma ORM',
+      'PostgreSQL',
+      'Better Auth',
+      'Zod',
+      'Resend',
+      'Vercel',
+    ]) {
+      expect(within(financeCard).getByText(tech)).toBeInTheDocument();
+    }
+    expect(
+      within(financeCard).getByRole('link', { name: /finance manager.*github/i }),
+    ).toHaveAttribute('href', 'https://github.com/paulusshewamre/FinanceManager');
+    expect(
+      within(financeCard).getByRole('link', { name: /finance manager.*live demo/i }),
+    ).toHaveAttribute('href', 'https://finance-manager-woad-nine.vercel.app/');
+    expect(
+      within(financeCard).getByRole('img', {
+        name: /finance manager web application/i,
+      }),
+    ).toHaveAttribute('src', '/images/projects/finance-manager.webp');
 
     const gridContainer = projectsSection.querySelector('div.grid');
     expect(gridContainer?.className).toContain('lg:grid-cols-6');
