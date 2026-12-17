@@ -5,7 +5,6 @@ import type { ProfileData } from '../types/portfolio';
  * and résumé configuration.
  *
  * Remaining placeholders/unconfirmed items:
- * - `socials[].href` (GitHub and LinkedIn URLs awaiting owner links — OQ-002)
  * - `resume.enabled` (remains `false` until verified PDF is supplied — OQ-006)
  */
 export const profile: ProfileData = {
@@ -88,16 +87,16 @@ export const profile: ProfileData = {
     {
       id: 'github',
       label: 'GitHub',
-      href: undefined,
-      placeholderHandle: '[PLACEHOLDER: github.com/username]',
+      href: 'https://github.com/paulusshewamre',
+      placeholderHandle: 'github.com/paulusshewamre',
       subtitle: 'Repositories & open source',
       icon: 'github',
     },
     {
       id: 'linkedin',
       label: 'LinkedIn',
-      href: undefined,
-      placeholderHandle: '[PLACEHOLDER: linkedin.com/in/username]',
+      href: 'https://www.linkedin.com/in/paulus-shewamare',
+      placeholderHandle: 'linkedin.com/in/paulus-shewamare',
       subtitle: 'Professional profile',
       icon: 'linkedin',
     },

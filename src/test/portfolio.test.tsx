@@ -184,7 +184,7 @@ describe('Personal Portfolio SPA — Phase 5.1 Content & Behavior', () => {
     expect(document.querySelector('progress')).toBeNull();
   });
 
-  it('enables verified email and phone CTAs while keeping copy-email, resume, and social links disabled/unlinked', () => {
+  it('enables verified email, phone, and social links while keeping copy-email and resume disabled', () => {
     renderPortfolio();
 
     const contactSection = screen.getByRole('region', { name: 'Get in Touch' });
@@ -200,15 +200,26 @@ describe('Personal Portfolio SPA — Phase 5.1 Content & Behavior', () => {
     expect(phoneLink).toHaveAttribute('href', 'tel:+251943322640');
 
     expect(within(contactSection).getByText('Addis Ababa, Ethiopia')).toBeInTheDocument();
-    expect(within(contactSection).getByText('[PLACEHOLDER: github.com/username]')).toBeInTheDocument();
-    expect(
-      within(contactSection).getByText('[PLACEHOLDER: linkedin.com/in/username]'),
-    ).toBeInTheDocument();
+    expect(within(contactSection).queryByText(/\[PLACEHOLDER:/i)).not.toBeInTheDocument();
 
     expect(screen.queryByRole('button', { name: /copy email/i })).not.toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /download resume/i })).not.toBeInTheDocument();
-    expect(screen.queryByRole('link', { name: /github profile/i })).not.toBeInTheDocument();
-    expect(screen.queryByRole('link', { name: /linkedin profile/i })).not.toBeInTheDocument();
+
+    const githubLinks = screen.getAllByRole('link', { name: /github profile/i });
+    expect(githubLinks.length).toBeGreaterThanOrEqual(2);
+    for (const link of githubLinks) {
+      expect(link).toHaveAttribute('href', 'https://github.com/paulusshewamre');
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    }
+
+    const linkedinLinks = screen.getAllByRole('link', { name: /linkedin profile/i });
+    expect(linkedinLinks.length).toBeGreaterThanOrEqual(2);
+    for (const link of linkedinLinks) {
+      expect(link).toHaveAttribute('href', 'https://www.linkedin.com/in/paulus-shewamare');
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    }
   });
 
   it('toggles theme cleanly and persists selection in localStorage', async () => {
