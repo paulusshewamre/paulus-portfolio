@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alex Rivera — Software Engineer &amp; AI Developer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-container": "#d6e5ff",
+            "inverse-primary": "#006b5f",
+            "secondary": "#a4c9ff",
+            "secondary-container": "#0267b8",
+            "surface-container-lowest": "#0b0e11",
+            "error": "#ffb4ab",
+            "surface-container-highest": "#323538",
+            "on-surface": "#e1e2e7",
+            "secondary-fixed-dim": "#a4c9ff",
+            "primary-fixed": "#62fae3",
+            "tertiary-fixed-dim": "#ffb875",
+            "primary": "#57f1db",
+            "on-surface-variant": "#bacac5",
+            "on-tertiary": "#4b2800",
+            "background": "#111417",
+            "surface-container-low": "#191c1f",
+            "inverse-on-surface": "#2e3134",
+            "on-primary-container": "#00574d",
+            "on-tertiary-fixed-variant": "#6b3b00",
+            "on-secondary-fixed-variant": "#004883",
+            "on-secondary-fixed": "#001c39",
+            "surface-container-high": "#272a2e",
+            "on-primary": "#003731",
+            "on-tertiary-container": "#744000",
+            "tertiary": "#ffd1aa",
+            "surface-bright": "#37393d",
+            "outline": "#859490",
+            "on-primary-fixed": "#00201c",
+            "tertiary-container": "#ffac5a",
+            "error-container": "#93000a",
+            "secondary-fixed": "#d4e3ff",
+            "surface-container": "#1d2023",
+            "outline-variant": "#3c4a46",
+            "surface-dim": "#111417",
+            "on-tertiary-fixed": "#2d1600",
+            "on-secondary": "#00315d",
+            "primary-fixed-dim": "#3cddc7",
+            "on-background": "#e1e2e7",
+            "inverse-surface": "#e1e2e7",
+            "surface": "#111417",
+            "surface-variant": "#323538",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed": "#ffdcc0",
+            "surface-tint": "#3cddc7",
+            "on-primary-fixed-variant": "#005047",
+            "primary-container": "#2dd4bf"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-mobile": "1.25rem",
+            "margin": "2rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter-mobile": "1rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "display-xl-mobile": ["Plus Jakarta Sans"],
+            "mono-badge": ["JetBrains Mono"],
+            "body-md": ["Inter"],
+            "mono-eyebrow": ["JetBrains Mono"],
+            "body-sm": ["Inter"],
+            "ui-label": ["Inter"],
+            "display-xl": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "display-xl-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.025em", "fontWeight": "800" }],
+            "mono-badge": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "mono-eyebrow": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "ui-label": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "display-xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .studio-card-highlight {
+      box-shadow: inset 0 1px 0 0 rgba(225, 226, 231, 0.06);
+    }
+    .hero-radial-glow {
+      background: radial-gradient(circle at 50% 35%, rgba(45, 212, 191, 0.12) 0%, rgba(11, 14, 17, 0) 65%);
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- 1. STICKY NAVBAR (64px) -->
+<header class="sticky top-0 z-50 h-16 w-full bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant">
+<div class="flex items-center justify-between max-w-[834px] mx-auto px-6 h-full">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight whitespace-nowrap" href="#">[PLACEHOLDER: Brand]</a>
+<nav aria-label="Primary Navigation" class="hidden sm:flex items-center gap-6">
+<a class="font-ui-label text-ui-label text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#about">About</a>
+<a class="font-ui-label text-ui-label text-primary dark:text-primary font-semibold hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#projects">Projects</a>
+<a class="font-ui-label text-ui-label text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#skills">Skills</a>
+<a class="font-ui-label text-ui-label text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center justify-center rounded-full bg-primary-container text-on-primary font-ui-label text-ui-label px-4 py-2 hover:bg-primary transition-all duration-200 active:scale-95" href="#contact">Resume</a>
+<button aria-label="Toggle theme" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low border border-outline text-on-surface-variant hover:text-on-surface hover:border-primary-container transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px]">light_mode</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-[834px] mx-auto px-6">
+<!-- 2. HERO -->
+<section class="relative pt-16 pb-20">
+<div class="hero-radial-glow absolute inset-0 pointer-events-none -z-10"></div>
+<div class="flex flex-col items-start">
+<p class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase mb-4">Software Engineering · Backend · Full-Stack · AI</p>
+<h1 class="font-display-xl text-display-xl text-on-surface mb-5">[PLACEHOLDER: Portfolio Owner Full Name]</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-8">[PLACEHOLDER: Building reliable backend systems, full-stack web apps, and applied AI tools.]</p>
+<!-- Row of 48px CTAs -->
+<div class="flex flex-wrap items-center gap-4 mb-6">
+<a class="inline-flex items-center justify-center h-12 px-6 rounded-lg bg-primary-container text-on-primary font-ui-label text-ui-label hover:bg-primary transition-all duration-200 active:scale-95" href="#projects">
+            View My Projects →
+          </a>
+<a class="inline-flex items-center justify-center h-12 px-6 rounded-lg bg-transparent border border-outline text-on-surface font-ui-label text-ui-label hover:border-primary-container hover:text-primary transition-all duration-200 active:scale-95" href="#contact">
+            Contact Me
+          </a>
+</div>
+<!-- 44px Pill Links -->
+<div class="flex flex-wrap items-center gap-3 mb-10">
+<a class="inline-flex items-center justify-center h-11 px-4 rounded-full bg-surface-container border border-outline text-on-surface font-ui-label text-ui-label hover:border-primary-container hover:text-primary transition-colors duration-200" href="https://github.com" rel="noreferrer" target="_blank">
+            GitHub ↗
+          </a>
+<a class="inline-flex items-center justify-center h-11 px-4 rounded-full bg-surface-container border border-outline text-on-surface font-ui-label text-ui-label hover:border-primary-container hover:text-primary transition-colors duration-200" href="https://linkedin.com" rel="noreferrer" target="_blank">
+            LinkedIn ↗
+          </a>
+<a class="inline-flex items-center justify-center h-11 px-4 rounded-full bg-surface-container border border-outline text-on-surface font-ui-label text-ui-label hover:border-primary-container hover:text-primary transition-colors duration-200" href="#contact">
+            Download Resume
+          </a>
+</div>
+<!-- Compact full-width CURRENT FOCUS strip -->
+<div class="w-full rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-2.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase">Current Focus</span>
+</div>
+<p class="font-mono-badge text-mono-badge text-on-surface-variant">HiLCoE '27 · iCog Labs · Addis Ababa · [PLACEHOLDER: Availability]</p>
+</div>
+</div>
+</section>
+<!-- 3. ABOUT ME -->
+<section class="py-16 border-t border-outline-variant" id="about">
+<div class="mb-8">
+<p class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase mb-2">01 / ABOUT ME</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">About Me</h2>
+</div>
+<div class="grid grid-cols-12 gap-6 items-start">
+<!-- Left narrative (6 cols) -->
+<div class="col-span-12 md:col-span-6 space-y-4"><p class="font-body-md text-body-md text-on-surface-variant">[PLACEHOLDER: Concise personal introduction, engineering interests across backend, full-stack, and AI, and what you enjoy building.]</p></div>
+<!-- Right card (6 cols) -->
+<div class="col-span-12 md:col-span-6 rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-6 space-y-6">
+<div>
+<p class="font-mono-eyebrow text-mono-eyebrow text-secondary uppercase mb-2">Education</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">HiLCoE School of Computer Science and Technology</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Expected 2027 · [PLACEHOLDER: Degree &amp; Start Year]</p>
+</div>
+<div class="pt-5 border-t border-outline-variant">
+<p class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase mb-2">Experience</p>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">iCog Labs</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">[PLACEHOLDER: AI Role, Dates &amp; Approved Highlights]</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PROJECTS -->
+<section class="py-16 border-t border-outline-variant" id="projects">
+<div class="mb-8">
+<p class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase mb-2">02 / SELECTED WORK</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Selected Projects</h2>
+</div>
+<!-- Featured Card #1: Full-width horizontal split (6 cols preview / 6 cols content) -->
+<article class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight overflow-hidden mb-6 hover:border-outline transition-colors duration-200">
+<div class="grid grid-cols-12">
+<div class="col-span-12 md:col-span-6 bg-surface-container p-4 flex items-center justify-center">
+<div class="w-full aspect-[16/10] rounded-lg overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A sleek dark-mode event ticketing dashboard interface displayed on a floating obsidian frame, featuring real-time ticket sales analytics, teal data visualization charts, and clean tabular geometry. Shot in a contemporary digital studio aesthetic with deep slate surfaces, subtle top-edge highlights, and luminous botanical teal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZCbyFXzLMGgglTezDA1QctKQCdCKibdcoHGAdnhN4wATP0UTbwUZOdRR8qSjW72iIJjNYUQrk0CDLRQ6Cw3N9JN3I3C01kYakbI98wG5w0jIGOKdeuo2gZhp3QxVzDoPOE0-IDHLGSTdpPaokRVOnre1piSfBMd7kG2s9_CNiRCzSSJBvoGAX4tYB9sHPITlIYAHvGINfcamVjBInXuSP7o0LmL40DJ3yiLOtRZpQ4D7HXklQxeWL89AlHd7z"/>
+</div>
+</div>
+<div class="col-span-12 md:col-span-6 p-6 flex flex-col justify-between">
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-3">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded-full bg-on-primary text-primary border border-outline-variant">Featured</span>
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded-full bg-on-tertiary text-tertiary border border-outline-variant">Ongoing</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">DAFTECH / Event Ticketing System</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">[PLACEHOLDER: Verified project description…]</p>
+<div class="flex flex-wrap gap-2 mb-5"><span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">[PLACEHOLDER: Verified Stack]</span></div>
+</div>
+<div class="flex items-center gap-5 pt-4 border-t border-outline-variant">
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://example.com" rel="noreferrer" target="_blank">Live Demo ↗</a>
+</div>
+</div>
+</div>
+</article>
+<!-- 2x2 Grid for Projects #2 - #5 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Project #2 -->
+<article class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-5 flex flex-col justify-between hover:border-outline transition-colors duration-200">
+<div>
+<div class="w-full aspect-[16/10] rounded-lg bg-surface-container border-[1.5px] border-dashed border-outline flex flex-col items-center justify-center p-4 mb-4 text-center">
+<span class="material-symbols-outlined text-on-surface-variant mb-1.5 text-[22px]">hub</span>
+<span class="font-mono-badge text-mono-badge text-on-surface-variant tracking-wider">NO PREVIEW · SEMANTIC ARCHITECTURE</span>
+</div>
+<div class="flex items-center gap-2 mb-2.5">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded-full bg-on-secondary text-secondary border border-outline-variant">Experimental</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">AI-Powered Recommendation &amp; Semantic Search System</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">[PLACEHOLDER: Verified project description…]</p>
+<div class="flex flex-wrap gap-2 mb-5"><span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">[PLACEHOLDER: AI/ML Stack]</span></div>
+</div>
+<div class="pt-3 border-t border-outline-variant">
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+</div>
+</article>
+<!-- Project #3 -->
+<article class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-5 flex flex-col justify-between hover:border-outline transition-colors duration-200">
+<div>
+<div class="w-full aspect-[16/10] rounded-lg overflow-hidden border border-outline-variant mb-4">
+<img class="w-full h-full object-cover" data-alt="A modern dark-mode e-commerce web application interface showing a curated product catalog grid, shopping cart drawer, and checkout summary. Designed in an obsidian studio dark theme with deep slate cards, crisp hairline borders, and subtle botanical teal interactive highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxmvn299BZMZzg_yUoMXI3Cx_68ixiJdWxzzGr3P3PnYguvX63MjeOkt4BT3vx9ukXrlmZ8x7DH79FOm10g-qAjLyR5QtA2Jxkk4pkJN9AV6Be4Vw5WEcw9oj_3n1JmYYohwFp22jcvuVEA8D4-QRUyWKwQ0ZnL6AZcbq-rrMxHc9q5MK7HlvSWbmZVsYwDNapXdaZ474lg-lfhxUghc-KLX1swZ2yws9PctDXs-2drrT4XP1KgAlBS30FbYf7"/>
+</div>
+<div class="flex items-center gap-2 mb-2.5">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded-full bg-on-primary text-primary border border-outline-variant">Completed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">E-Commerce Application</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">[PLACEHOLDER: Verified project description…]</p>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">Django</span>
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">JavaScript</span>
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">PostgreSQL</span>
+</div>
+</div>
+<div class="flex items-center gap-5 pt-3 border-t border-outline-variant">
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://example.com" rel="noreferrer" target="_blank">Live Demo ↗</a>
+</div>
+</article>
+<!-- Project #4 -->
+<article class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-5 flex flex-col justify-between hover:border-outline transition-colors duration-200">
+<div>
+<div class="w-full aspect-[16/10] rounded-lg bg-surface-container border-[1.5px] border-dashed border-outline flex flex-col items-center justify-center p-4 mb-4 text-center">
+<span class="material-symbols-outlined text-on-surface-variant mb-1.5 text-[22px]">account_balance_wallet</span>
+<span class="font-mono-badge text-mono-badge text-on-surface-variant tracking-wider">NO PREVIEW · LEDGER SYSTEM</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Income and Expense Management Application</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">[PLACEHOLDER: Verified project description…]</p>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">C#</span>
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">.NET</span>
+</div>
+</div>
+<div class="pt-3 border-t border-outline-variant">
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+</div>
+</article>
+<!-- Project #5 -->
+<article class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-5 flex flex-col justify-between hover:border-outline transition-colors duration-200">
+<div>
+<div class="w-full aspect-[16/10] rounded-lg overflow-hidden border border-outline-variant mb-4">
+<img class="w-full h-full object-cover" data-alt="A dark-mode interactive browser game suite interface featuring clean geometric puzzle boards, score counters, and responsive game controls. Rendered in an obsidian studio aesthetic with slate surfaces, crisp 1px borders, and luminous teal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0Qi3fMp4Sk1QO7MrpZoKJgCj0Nm0elAfhXCJLGFB5lRAu3Gho3xeoM96j6i4Ug2Pc-kxD9K5NGCiQwH_MKl_YFg9kclhn_Jy44yP0QdwMr9ZazdButvvEseMsaNAqnR4_tg1pSSNX8rcf8L28PBslV_l76npXuTyPUHC4lXdDsqeqnIwsX8nYQHZNKVNUSuml-g7eLZG1vmIhBmB12LVAKdibTOl8v2I36VFNpPljOVbzOWLb3cNAByP4Z-6M"/>
+</div>
+<div class="flex items-center gap-2 mb-2.5">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded-full bg-on-primary text-primary border border-outline-variant">Completed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">React-Based Interactive Games</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">[PLACEHOLDER: Verified project description…]</p>
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">React</span>
+<span class="font-mono-badge text-mono-badge px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-outline-variant">[PLACEHOLDER: TS/JS]</span>
+</div>
+</div>
+<div class="flex items-center gap-5 pt-3 border-t border-outline-variant">
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noreferrer" target="_blank">GitHub ↗</a>
+<a class="font-ui-label text-ui-label text-on-surface-variant hover:text-primary transition-colors" href="https://example.com" rel="noreferrer" target="_blank">Live Demo ↗</a>
+</div>
+</article>
+</div>
+</section>
+<!-- 5. SKILLS -->
+<section class="py-16 border-t border-outline-variant" id="skills">
+<div class="mb-8">
+<p class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase mb-2">03 / CAPABILITIES</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Technical Skills</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card 1 -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Programming Languages</h3>
+<div class="flex flex-wrap gap-2.5">
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">code</span>Python
+            </span>
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">terminal</span>C#
+            </span>
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">javascript</span>JavaScript
+            </span>
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">data_object</span>[PLACEHOLDER: Verified]</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Frameworks &amp; Libraries</h3>
+<div class="flex flex-wrap gap-2.5">
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">layers</span>Django
+            </span>
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">deployed_code</span>.NET
+            </span>
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">widgets</span>React
+            </span>
+<span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">bolt</span>[PLACEHOLDER: Verified]</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Databases</h3>
+<div class="flex flex-wrap gap-2.5"><span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface"><span class="material-symbols-outlined text-[16px] text-secondary">database</span>PostgreSQL</span><span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface"><span class="material-symbols-outlined text-[16px] text-secondary">storage</span>[PLACEHOLDER: Verified]</span></div>
+</div>
+<!-- Card 4 -->
+<div class="rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">AI &amp; Core Technologies</h3>
+<div class="flex flex-wrap gap-2.5"><span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface"><span class="material-symbols-outlined text-[16px] text-primary">neurology</span>[PLACEHOLDER: Verified AI/ML Skills]</span></div>
+</div>
+<!-- Card 5 (spans 2 columns full width) -->
+<div class="md:col-span-2 rounded-xl bg-surface-container-low border border-outline-variant studio-card-highlight p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Tools &amp; Platforms</h3>
+<div class="flex flex-wrap gap-2.5"><span class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-surface-container border border-outline-variant font-mono-badge text-mono-badge text-on-surface"><span class="material-symbols-outlined text-[16px] text-on-surface-variant">commit</span>[PLACEHOLDER: Verified Tools &amp; Platforms]</span></div>
+</div>
+</div>
+</section>
+<!-- 6. CONTACT -->
+<section class="py-16 border-t border-outline-variant" id="contact">
+<div class="mb-8">
+<p class="font-mono-eyebrow text-mono-eyebrow text-primary uppercase mb-2">04 / CONTACT</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Get in Touch</h2>
+</div>
+<div class="rounded-xl bg-surface-container-low border border-outline-variant border-t-2 border-t-primary-container studio-card-highlight p-6 md:p-8">
+<div class="grid grid-cols-12 gap-6 items-center">
+<!-- Left (7 cols) -->
+<div class="col-span-12 md:col-span-7 space-y-5">
+<p class="font-body-md text-body-md text-on-surface-variant">[PLACEHOLDER: Open to software engineering roles, technical collaborations, and applied AI projects.]</p>
+<p class="font-mono-badge text-mono-badge text-primary" id="contact-email">[PLACEHOLDER: email@example.com]</p>
+<div class="flex flex-wrap items-center gap-3 pt-1">
+<a class="inline-flex items-center justify-center h-12 px-6 rounded-lg bg-primary-container text-on-primary font-ui-label text-ui-label hover:bg-primary transition-all duration-200 active:scale-95" href="mailto:alex.rivera@example.com">
+                Send Email
+              </a>
+<button class="inline-flex items-center justify-center h-12 px-6 rounded-lg bg-transparent border border-outline text-on-surface font-ui-label text-ui-label hover:border-primary-container hover:text-primary transition-all duration-200 active:scale-95" id="copy-email-btn" type="button">
+                Copy Email
+              </button>
+</div>
+</div>
+<!-- Right (5 cols) -->
+<div class="col-span-12 md:col-span-5 flex flex-col gap-3">
+<a class="flex items-center justify-between p-4 rounded-lg bg-surface-container border border-outline-variant hover:border-primary-container transition-colors duration-200" href="https://github.com" rel="noreferrer" target="_blank">
+<div>
+<p class="font-ui-label text-ui-label text-on-surface">GitHub ↗</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">[PLACEHOLDER: github.com/username]</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">code</span>
+</a>
+<a class="flex items-center justify-between p-4 rounded-lg bg-surface-container border border-outline-variant hover:border-primary-container transition-colors duration-200" href="https://linkedin.com" rel="noreferrer" target="_blank">
+<div>
+<p class="font-ui-label text-ui-label text-on-surface">LinkedIn ↗</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">[PLACEHOLDER: linkedin.com/in/username]</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 7. MINIMAL FOOTER -->
+<footer class="w-full py-8 bg-surface dark:bg-surface border-t border-outline-variant dark:border-outline-variant">
+<div class="flex flex-col sm:flex-row items-center justify-between max-w-[834px] mx-auto px-6 gap-4">
+<span class="font-ui-label text-ui-label text-on-surface dark:text-on-surface">[PLACEHOLDER: Portfolio Owner Full Name]</span>
+<div class="flex items-center gap-6">
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#about">About</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#projects">Projects</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#skills">Skills</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#contact">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+    const copyBtn = document.getElementById('copy-email-btn');
+    const emailText = document.getElementById('contact-email')?.textContent?.trim() || 'alex.rivera@example.com';
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard?.writeText(emailText).catch(() => {});
+        const original = copyBtn.textContent;
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => {
+          copyBtn.textContent = original;
+        }, 1800);
+      });
+    }
+  </script>
+</body></html>

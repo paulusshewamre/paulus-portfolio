@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>YN — Software Engineering · Full-Stack · AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2563EB",
+            "background-light": "#f6f6f8",
+            "background-dark": "#111621",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.03em; }
+    .font-body { font-family: 'Inter', sans-serif; }
+    .font-mono-meta { font-family: 'JetBrains Mono', monospace; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-body antialiased selection:bg-primary/15 selection:text-primary overflow-x-hidden">
+<!-- 1. Sticky Mobile Header (56px height) -->
+<header class="sticky top-0 z-50 w-full h-14 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md shadow-sm transition-colors">
+<div class="max-w-5xl mx-auto px-4 h-full flex items-center justify-between">
+<!-- Brand Monogram -->
+<a class="font-headline font-extrabold tracking-tight text-lg text-slate-900 dark:text-white flex items-center gap-2 min-h-[44px] px-1" href="#">
+<span>YN</span>
+</a>
+<!-- Desktop Nav (hidden on mobile) -->
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors" href="#about">About</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors" href="#projects">Projects</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors" href="#skills">Skills</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors" href="#contact">Contact</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors" href="#resume">Resume</a>
+</nav>
+<!-- Trailing Actions: Theme Toggle (44x44) + Hamburger Menu (44x44) -->
+<div class="flex items-center gap-1">
+<button aria-label="Toggle dark mode" class="w-11 h-11 rounded-full flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 active:scale-95 transition-all" id="theme-toggle" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="dark_mode">dark_mode</span>
+</button>
+<button aria-expanded="false" aria-label="Open navigation menu" class="md:hidden w-11 h-11 rounded-full flex items-center justify-center text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 active:scale-95 transition-all" id="menu-toggle" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Dropdown Drawer -->
+<div class="hidden md:hidden bg-white dark:bg-slate-900 shadow-lg px-4 py-4 space-y-1" id="mobile-menu">
+<a class="mobile-nav-link block px-3 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" href="#about">About</a>
+<a class="mobile-nav-link block px-3 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" href="#projects">Projects</a>
+<a class="mobile-nav-link block px-3 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" href="#skills">Skills</a>
+<a class="mobile-nav-link block px-3 py-3 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" href="#contact">Contact</a>
+<a class="mobile-nav-link block px-3 py-3 rounded-lg text-base font-medium text-primary hover:bg-primary/10" href="#resume">Resume</a>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-4">
+<!-- Section 1: Hero (Above fold on 390x844) -->
+<section class="pt-10 pb-12 border-b border-slate-200 dark:border-slate-800" id="hero">
+<p class="font-mono-meta text-xs font-medium text-primary mb-3 tracking-tight">
+        Software Engineering · Full-Stack · AI
+      </p>
+<h1 class="font-headline font-extrabold text-4xl leading-[1.1] text-slate-900 dark:text-white mb-4">
+        [PLACEHOLDER: Full Name]
+      </h1>
+<p class="text-base leading-relaxed text-slate-600 dark:text-slate-300 max-w-[65ch] mb-7">
+        Building resilient full-stack applications and applied AI systems with clean architecture, thoughtful interfaces, and measurable impact.
+      </p>
+<!-- Stacked Full-Width CTAs (>= 44px height) -->
+<div class="flex flex-col gap-3 mb-6">
+<a class="w-full min-h-[44px] px-5 py-3 rounded-lg bg-primary text-white font-medium text-sm flex items-center justify-center gap-2 hover:opacity-95 active:scale-[0.99] transition-all" href="#projects">
+<span>View My Projects</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_downward">arrow_downward</span>
+</a>
+<a class="w-full min-h-[44px] px-5 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white font-medium text-sm flex items-center justify-center hover:bg-slate-50 dark:hover:bg-slate-800 active:scale-[0.99] transition-all" href="#contact">
+          Contact Me
+        </a>
+</div>
+<!-- Compact Social & Resume Icon-Button Row (>= 44x44px) -->
+<div class="flex items-center gap-2">
+<a aria-label="GitHub" class="min-w-[44px] min-h-[44px] px-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 flex items-center justify-center gap-1.5 text-xs font-medium hover:border-slate-300 dark:hover:border-slate-700 transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]" data-icon="code">code</span>
+<span>GitHub</span>
+</a>
+<a aria-label="LinkedIn" class="min-w-[44px] min-h-[44px] px-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 flex items-center justify-center gap-1.5 text-xs font-medium hover:border-slate-300 dark:hover:border-slate-700 transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]" data-icon="work">work</span>
+<span>LinkedIn</span>
+</a>
+<a aria-label="Resume" class="min-w-[44px] min-h-[44px] px-3 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 flex items-center justify-center gap-1.5 text-xs font-medium hover:border-slate-300 dark:hover:border-slate-700 transition-colors" href="#resume">
+<span class="material-symbols-outlined text-[18px]" data-icon="description">description</span>
+<span>Resume</span>
+</a>
+</div>
+</section>
+<!-- Section 2: About Me -->
+<section class="py-12 border-b border-slate-200 dark:border-slate-800" id="about">
+<div class="flex items-center gap-2 mb-4">
+<span class="font-mono-meta text-xs text-primary">01</span>
+<h2 class="font-headline font-bold text-2xl text-slate-900 dark:text-white">About Me</h2>
+</div>
+<p class="text-base leading-[1.65] text-slate-600 dark:text-slate-300 max-w-[65ch] mb-6">
+        I am a computer science student and software engineer focused on bridging modern web engineering with practical machine learning. I enjoy designing calm, maintainable systems—from semantic search pipelines to responsive full-stack products.
+      </p>
+<div class="space-y-3">
+<!-- Education Card -->
+<div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]" data-icon="school">school</span>
+</div>
+<div>
+<p class="font-mono-meta text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">Education</p>
+<p class="text-sm font-semibold text-slate-900 dark:text-white leading-snug">
+                HiLCoE School of Computer Science and Technology
+              </p>
+<p class="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                Expected 2027 · [PLACEHOLDER: Degree]
+              </p>
+</div>
+</div>
+</div>
+<!-- Experience Card -->
+<div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-lg bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]" data-icon="neurology">neurology</span>
+</div>
+<div>
+<p class="font-mono-meta text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">Experience</p>
+<p class="text-sm font-semibold text-slate-900 dark:text-white leading-snug">
+                iCog Labs
+              </p>
+<p class="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                [PLACEHOLDER: AI Role &amp; Highlight]
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Projects (1-column stack of 5 seed projects) -->
+<section class="py-12 border-b border-slate-200 dark:border-slate-800" id="projects">
+<div class="flex items-center gap-2 mb-6">
+<span class="font-mono-meta text-xs text-primary">02</span>
+<h2 class="font-headline font-bold text-2xl text-slate-900 dark:text-white">Projects</h2>
+</div>
+<div class="space-y-5">
+<!-- Project 1: DAFTECH / Event Ticketing System -->
+<article class="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="aspect-[16/10] w-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist editorial UI mockup of an event ticketing web application displayed on a sleek laptop screen resting on a bright white desk. Soft natural daylight illuminates the scene, highlighting crisp typography, royal blue accent buttons, and structured event cards in a calm, modern daylight aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMrQ7EDPq6i3XEEOFAeUVPodfpN4bDyHLFGkt8SOLe1om6upqujhhtazJWr0UCbWoB2pWqmVDShZm3extgEveFJ8WcUPklOCD9sOiJPC7idNSWkOW2-58Rcbn8icDSgyRmRLuwRsLKUsSYLcwmrAQgdNfYNAKDvAvHxwbg4A7-AHNa4833U6ZLlZckiF09SvN8Ktaw8pHzXHQYbvdMzH5Ci9szI5LfOaah_UvcSC4Ui4kre__9DqGIGzKuixmxTw"/>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-lg text-slate-900 dark:text-white mb-1.5">DAFTECH / Event Ticketing System</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+              End-to-end event discovery, QR-code ticket generation, and organizer analytics dashboard built for high-concurrency bookings.
+            </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">Next.js</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">TypeScript</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">PostgreSQL</span>
+</div>
+<div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+<a class="flex-1 min-h-[44px] rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="code">code</span>
+<span>GitHub</span>
+</a>
+<a class="flex-1 min-h-[44px] rounded-lg bg-primary/10 text-primary flex items-center justify-center gap-1.5 text-xs font-medium hover:bg-primary/15 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+<span>Live Demo</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 2: AI-Powered Recommendation & Semantic Search System (16:10 minimal fallback frame) -->
+<article class="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="aspect-[16/10] w-full bg-slate-100 dark:bg-slate-800/70 flex flex-col items-center justify-center p-6 text-center border-b border-slate-200 dark:border-slate-800">
+<div class="w-11 h-11 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-primary mb-2.5 shadow-sm">
+<span class="material-symbols-outlined text-[22px]" data-icon="manage_search">manage_search</span>
+</div>
+<span class="font-mono-meta text-[11px] text-slate-500 dark:text-slate-400">VECTOR EMBEDDINGS · SEMANTIC INDEX</span>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-lg text-slate-900 dark:text-white mb-1.5">AI-Powered Recommendation &amp; Semantic Search System</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+              Dense vector retrieval pipeline combining transformer embeddings with hybrid keyword ranking for sub-50ms contextual recommendations.
+            </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">Python</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">FastAPI</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">FAISS</span>
+</div>
+<div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+<a class="flex-1 min-h-[44px] rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="code">code</span>
+<span>GitHub</span>
+</a>
+<a class="flex-1 min-h-[44px] rounded-lg bg-primary/10 text-primary flex items-center justify-center gap-1.5 text-xs font-medium hover:bg-primary/15 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+<span>Live Demo</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 3: E-Commerce Application -->
+<article class="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="aspect-[16/10] w-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern minimalist e-commerce storefront interface shown on a mobile device and tablet arranged neatly on a light gray studio surface. Crisp product photography, clean 1px hairline borders, and subtle royal blue call-to-action buttons create an editorial daylight aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5x02DIt1Q3oGGOLgXcCMczjhkr13mHLvXygtnKUUHR1-cDvvuxOSv3nGJvViZR1qY4C36KGL-qSEOJ3fQxhYL4rOmJ1KaClWZaorDGsH4fsiN_JON08BSu4MPQeH-8x5BB6EFvM8YVQoYx4U89wMXnuphYSN7dG2TSHo0Sn7xDj28hzZ1AItmXHy7IuVM2UIcH527m7s2n2oo6IO2Ax1nWK1ABSDuiXuk7hlhDY_596O4FscdTZdYdE7bXbHxJg"/>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-lg text-slate-900 dark:text-white mb-1.5">E-Commerce Application</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+              Full-stack storefront with real-time inventory sync, optimistic cart state, and streamlined checkout architecture.
+            </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">React</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">Node.js</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">Stripe</span>
+</div>
+<div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+<a class="flex-1 min-h-[44px] rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="code">code</span>
+<span>GitHub</span>
+</a>
+<a class="flex-1 min-h-[44px] rounded-lg bg-primary/10 text-primary flex items-center justify-center gap-1.5 text-xs font-medium hover:bg-primary/15 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+<span>Live Demo</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 4: Income and Expense Management Application (16:10 minimal fallback frame) -->
+<article class="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="aspect-[16/10] w-full bg-slate-100 dark:bg-slate-800/70 flex flex-col items-center justify-center p-6 text-center border-b border-slate-200 dark:border-slate-800">
+<div class="w-11 h-11 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-teal-600 dark:text-teal-400 mb-2.5 shadow-sm">
+<span class="material-symbols-outlined text-[22px]" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<span class="font-mono-meta text-[11px] text-slate-500 dark:text-slate-400">LEDGER ENGINE · CASHFLOW ANALYTICS</span>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-lg text-slate-900 dark:text-white mb-1.5">Income and Expense Management Application</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+              Personal finance tracker featuring automated category tagging, monthly cashflow summaries, and CSV export.
+            </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">TypeScript</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">Tailwind</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">SQLite</span>
+</div>
+<div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+<a class="flex-1 min-h-[44px] rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="code">code</span>
+<span>GitHub</span>
+</a>
+<a class="flex-1 min-h-[44px] rounded-lg bg-primary/10 text-primary flex items-center justify-center gap-1.5 text-xs font-medium hover:bg-primary/15 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+<span>Live Demo</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Project 5: React-Based Interactive Games -->
+<article class="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="aspect-[16/10] w-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, geometric puzzle game interface rendered on a minimal white screen, featuring crisp grid tiles in slate gray, royal blue, and teal accents. Soft studio lighting and a distraction-free editorial layout emphasize precision and tactile interaction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAACiDEupPA3ZmKSX1MA2PhLN609f6wUiT66aSYw45bbs0TVjtKhBD4Tz7kcWixefGeQqCGCes5VkWlh4irTz-b2v8NT78COigkczFA6QCTceKle_E7ZlosGbClDedlMGDmV-kzsNuVUhRwOrYvZB_zB20xqVt-G3TKt73STUSCBsjtfXrq3AS2SBgLTsK3gLpEgEgwjB-OZ9aQF5XKks5j8-eciiUKs7eYv0o489UQ_9R6qGgJRiTSEmwhojgiOw"/>
+</div>
+<div class="p-4">
+<h3 class="font-headline font-bold text-lg text-slate-900 dark:text-white mb-1.5">React-Based Interactive Games</h3>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+              Collection of deterministic browser games built with custom React hooks, keyboard accessibility, and local high-score persistence.
+            </p>
+<div class="flex flex-wrap gap-1.5 mb-4">
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">React</span>
+<span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono-meta text-[11px]">State Machines</span>
+</div>
+<div class="flex items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+<a class="flex-1 min-h-[44px] rounded-lg border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="code">code</span>
+<span>GitHub</span>
+</a>
+<a class="flex-1 min-h-[44px] rounded-lg bg-primary/10 text-primary flex items-center justify-center gap-1.5 text-xs font-medium hover:bg-primary/15 transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="open_in_new">open_in_new</span>
+<span>Live Demo</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Section 4: Skills (Stacked category panels with 2-column icon+label tiles, ZERO percentage bars) -->
+<section class="py-12 border-b border-slate-200 dark:border-slate-800" id="skills">
+<div class="flex items-center gap-2 mb-6">
+<span class="font-mono-meta text-xs text-primary">03</span>
+<h2 class="font-headline font-bold text-2xl text-slate-900 dark:text-white">Skills</h2>
+</div>
+<div class="space-y-5">
+<!-- Category 1 -->
+<div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<h3 class="font-mono-meta text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">Languages &amp; Core</h3>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="code">code</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">TypeScript</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="terminal">terminal</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">Python</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="javascript">javascript</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">JavaScript</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="database">database</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">SQL</span>
+</div>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<h3 class="font-mono-meta text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">Frontend &amp; Backend</h3>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-teal-600 dark:text-teal-400" data-icon="web">web</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">React / Next.js</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-teal-600 dark:text-teal-400" data-icon="style">style</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">Tailwind CSS</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-teal-600 dark:text-teal-400" data-icon="dns">dns</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">Node.js</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-teal-600 dark:text-teal-400" data-icon="bolt">bolt</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">FastAPI</span>
+</div>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<h3 class="font-mono-meta text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">AI &amp; Infrastructure</h3>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="neurology">neurology</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">PyTorch</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="manage_search">manage_search</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">Vector Search</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="deployed_code">deployed_code</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">Docker</span>
+</div>
+<div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+<span class="material-symbols-outlined text-[18px] text-primary" data-icon="commit">commit</span>
+<span class="text-sm font-medium text-slate-800 dark:text-slate-200">Git / CI</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Contact -->
+<section class="py-12" id="contact">
+<div class="flex items-center gap-2 mb-3">
+<span class="font-mono-meta text-xs text-primary">04</span>
+<h2 class="font-headline font-bold text-2xl text-slate-900 dark:text-white">Contact</h2>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+        Open to software engineering internships, full-stack collaborations, and AI research opportunities.
+      </p>
+<!-- Full-width Send Email CTA & Copy Email -->
+<div class="space-y-3 mb-6">
+<a class="w-full min-h-[44px] px-5 py-3 rounded-lg bg-primary text-white font-medium text-sm flex items-center justify-center gap-2 hover:opacity-95 active:scale-[0.99] transition-all" href="mailto:hello@example.com">
+<span class="material-symbols-outlined text-[18px]" data-icon="mail">mail</span>
+<span>Send Email</span>
+</a>
+<button class="w-full min-h-[44px] px-5 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white font-medium text-sm flex items-center justify-center gap-2 hover:bg-slate-50 dark:hover:bg-slate-800 active:scale-[0.99] transition-all" id="copy-email-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span>
+<span id="copy-email-text">Copy Email</span>
+</button>
+</div>
+<!-- Stacked GitHub / LinkedIn Action Rows -->
+<div class="space-y-2.5">
+<a class="w-full min-h-[44px] px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between text-sm font-medium text-slate-800 dark:text-slate-200 hover:border-slate-300 dark:hover:border-slate-700 transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-slate-500" data-icon="code">code</span>
+<span>GitHub</span>
+</span>
+<span class="material-symbols-outlined text-[18px] text-slate-400" data-icon="arrow_outward">arrow_outward</span>
+</a>
+<a class="w-full min-h-[44px] px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center justify-between text-sm font-medium text-slate-800 dark:text-slate-200 hover:border-slate-300 dark:hover:border-slate-700 transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-[18px] text-slate-500" data-icon="work">work</span>
+<span>LinkedIn</span>
+</span>
+<span class="material-symbols-outlined text-[18px] text-slate-400" data-icon="arrow_outward">arrow_outward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Minimal Footer -->
+<footer class="w-full bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-mono-meta text-xs text-slate-500 dark:text-slate-400 text-center sm:text-left">
+        © 2025 Developer Portfolio. Editorial Minimalism.
+      </p>
+<div class="flex items-center gap-5 text-sm font-medium">
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors min-h-[44px] flex items-center" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors min-h-[44px] flex items-center" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors min-h-[44px] flex items-center" href="mailto:hello@example.com">Email</a>
+</div>
+</div>
+</footer>
+<script>
+    // Theme Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    themeToggle.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+    });
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+    menuToggle.addEventListener('click', () => {
+      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Copy Email Interaction
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyText = document.getElementById('copy-email-text');
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText('hello@example.com');
+      copyText.textContent = 'Copied to clipboard';
+      setTimeout(() => {
+        copyText.textContent = 'Copy Email';
+      }, 2000);
+    });
+  </script>
+</body></html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>[PLACEHOLDER: Portfolio Owner Full Name] — Software Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#3B82F6",
+            "accent-link": "#60A5FA",
+            "canvas": "#111216",
+            "surface-elevated": "#181A20",
+            "surface-inset": "#20232B",
+            "border-hairline": "#282B36",
+            "border-strong": "#3B4259",
+            "ink-primary": "#F4F5F8",
+            "ink-secondary": "#A1A7B8",
+            "ink-muted": "#848B9E",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    h1, h2, h3, h4, .font-headline {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -0.03em;
+    }
+    .font-mono-meta {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="bg-[#111216] text-[#F4F5F8] antialiased selection:bg-[#3B82F6]/25 selection:text-[#60A5FA] transition-colors duration-200">
+<!-- Sticky Top Navbar -->
+<header class="sticky top-0 w-full z-50 bg-[#111216]/80 backdrop-blur-md border-b border-[#282B36]">
+<div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+<a class="font-headline font-extrabold tracking-tight text-lg text-[#F4F5F8] active:scale-95 transition-transform duration-150" href="#">YN</a>
+<nav class="hidden md:flex items-center gap-7 text-sm">
+<a class="text-[#A1A7B8] font-medium hover:text-[#F4F5F8] transition-colors active:scale-95 duration-150" href="#about">About</a>
+<a class="text-[#A1A7B8] font-medium hover:text-[#F4F5F8] transition-colors active:scale-95 duration-150" href="#projects">Projects</a>
+<a class="text-[#A1A7B8] font-medium hover:text-[#F4F5F8] transition-colors active:scale-95 duration-150" href="#skills">Skills</a>
+<a class="text-[#A1A7B8] font-medium hover:text-[#F4F5F8] transition-colors active:scale-95 duration-150" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center px-3.5 py-1.5 text-sm font-medium text-[#F4F5F8] bg-[#181A20] border border-[#282B36] rounded-lg hover:border-[#3B4259] hover:text-white transition-colors active:scale-95 duration-150" href="#resume">
+          Resume
+        </a>
+<button aria-label="Switch to light mode" class="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-[#282B36] bg-[#181A20] text-[#A1A7B8] hover:border-[#3B4259] hover:text-[#F4F5F8] transition-colors active:scale-95 duration-150" id="theme-toggle" title="Switch to light mode" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="light_mode">light_mode</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6">
+<!-- Section 1: Hero -->
+<section class="pt-20 pb-24 md:pt-28 md:pb-32">
+<div class="max-w-3xl">
+<p class="font-mono-meta text-xs font-medium tracking-wide text-[#60A5FA] uppercase mb-4">
+          Software Engineering · Full-Stack · AI
+        </p>
+<h1 class="font-headline text-4xl sm:text-5xl md:text-6xl font-extrabold text-[#F4F5F8] leading-[1.1] mb-6">
+          [PLACEHOLDER: Portfolio Owner Full Name]
+        </h1>
+<p class="text-lg sm:text-xl text-[#A1A7B8] leading-relaxed max-w-2xl mb-10">
+          [PLACEHOLDER: Short engineering introduction covering Backend, Full-Stack &amp; AI focus.]
+        </p>
+<div class="flex flex-wrap items-center gap-4 mb-10">
+<a class="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#3B82F6] rounded-lg hover:bg-blue-500 transition-colors active:scale-95 duration-150" href="#projects">
+            View My Projects
+            <span class="material-symbols-outlined text-[18px]" data-icon="arrow_downward">arrow_downward</span>
+</a>
+<a class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-[#F4F5F8] bg-[#181A20] border border-[#282B36] rounded-lg hover:border-[#3B4259] hover:text-white transition-colors active:scale-95 duration-150" href="#contact">
+            Contact Me
+          </a>
+</div>
+<div class="flex flex-wrap items-center gap-6 text-sm font-medium text-[#848B9E]">
+<a class="inline-flex items-center gap-1.5 hover:text-[#F4F5F8] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]" data-icon="code">code</span>
+            GitHub
+          </a>
+<a class="inline-flex items-center gap-1.5 hover:text-[#F4F5F8] transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]" data-icon="work">work</span>
+            LinkedIn
+          </a>
+<a class="inline-flex items-center gap-1.5 hover:text-[#F4F5F8] transition-colors" href="#resume">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span>
+            Download Resume
+          </a>
+</div>
+</div>
+</section>
+<hr class="border-t border-[#282B36]"/>
+<!-- Section 2: About Me -->
+<section class="py-20 md:py-24 scroll-mt-16" id="about">
+<div class="flex items-center gap-3 mb-10">
+<span class="font-mono-meta text-xs font-medium text-[#848B9E]">01</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-[#F4F5F8]">About Me</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+<div class="lg:col-span-7 space-y-5">
+<h3 class="font-headline text-lg font-bold text-[#F4F5F8]">
+            What I enjoy building
+          </h3>
+<p class="text-[#A1A7B8] leading-[1.65] max-w-[65ch]">
+            [PLACEHOLDER: Personal engineering narrative...]
+          </p>
+</div>
+<div class="lg:col-span-5 bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl p-6 space-y-6">
+<div>
+<div class="flex items-center gap-2 font-mono-meta text-xs font-medium text-[#848B9E] uppercase mb-2">
+<span class="material-symbols-outlined text-[16px] text-[#60A5FA]" data-icon="school">school</span>
+              Education
+            </div>
+<p class="font-headline font-bold text-[#F4F5F8] text-sm">
+              HiLCoE School of Computer Science and Technology
+            </p>
+<p class="text-sm text-[#A1A7B8] mt-1">
+              Addis Ababa, Ethiopia · Expected 2027
+            </p>
+<p class="text-xs font-mono-meta text-[#848B9E] mt-1.5">
+              [PLACEHOLDER: Degree &amp; Start Year]
+            </p>
+</div>
+<hr class="border-t border-[#282B36]"/>
+<div>
+<div class="flex items-center gap-2 font-mono-meta text-xs font-medium text-[#848B9E] uppercase mb-2">
+<span class="material-symbols-outlined text-[16px] text-[#2DD4BF]" data-icon="biotech">biotech</span>
+              Experience
+            </div>
+<p class="font-headline font-bold text-[#F4F5F8] text-sm">
+              iCog Labs
+            </p>
+<p class="text-sm text-[#A1A7B8] mt-1">
+              [PLACEHOLDER: AI Role, Dates &amp; Approved Highlight]
+            </p>
+</div>
+</div>
+</div>
+</section>
+<hr class="border-t border-[#282B36]"/>
+<!-- Section 3: Projects -->
+<section class="py-20 md:py-24 scroll-mt-16" id="projects">
+<div class="flex items-center gap-3 mb-10">
+<span class="font-mono-meta text-xs font-medium text-[#848B9E]">02</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-[#F4F5F8]">Projects</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card 1: DAFTECH / Event Ticketing System -->
+<article class="flex flex-col justify-between bg-[#181A20] border border-[#282B36] border-t-2 border-t-[#3B82F6] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl overflow-hidden">
+<div>
+<div class="aspect-[16/10] bg-[#20232B] overflow-hidden border-b border-[#282B36]">
+<img class="w-full h-full object-cover" data-alt="Clean editorial web application dashboard interface for an event ticketing and management platform in bright daylight mode. Minimalist white cards, crisp hairline borders, subtle slate typography, and cobalt blue primary action buttons on a soft off-white canvas. High-key studio lighting, sharp UI details, modern software product design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGrT5Y9F3bKpJKsZZ0Cdt00aPtN5F78zwiBfnIzCohh_dEvjaHDW1CF0i2xF5OVgxfB7nWEpD6IwHxjpqJv97KVoB9L5-m5iCBOn5e99jigOYHCSfUuekqXp320tZsjpub7bdex7mufcpfq4nNWYIt4gE5ES8Jr5sl7vZL4pd7w2OEek4JCe-6rZIGXtOzRrFXgG2K-GRxH-wCkFT0JKLS8BHOWJmUXlDezpsJ9hM-oUP_k3dbaO2AkphwR4pRtg"/>
+</div>
+<div class="p-6">
+<div class="flex items-start justify-between gap-3 mb-3">
+<h3 class="font-headline text-lg font-bold text-[#F4F5F8] leading-snug">
+                  DAFTECH / Event Ticketing System
+                </h3>
+<span class="shrink-0 inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-mono-meta font-medium bg-amber-500/10 text-[#FBBF24] border border-amber-500/20">
+                  Ongoing
+                </span>
+</div>
+<p class="text-sm text-[#A1A7B8] leading-relaxed mb-5">
+                [PLACEHOLDER: Verified project description...]
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">
+                  [PLACEHOLDER: Verified Stack]
+                </span>
+</div>
+</div>
+</div>
+<div class="px-6 py-4 bg-[#20232B]/60 border-t border-[#282B36] flex items-center gap-5 text-sm font-medium">
+<a class="inline-flex items-center gap-1.5 text-[#A1A7B8] hover:text-[#60A5FA] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="code">code</span>
+              GitHub
+            </a>
+<a class="inline-flex items-center gap-1.5 text-[#60A5FA] hover:underline" href="#" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="open_in_new">open_in_new</span>
+              Live Demo
+            </a>
+</div>
+</article>
+<!-- Card 2: AI-Powered Recommendation & Semantic Search System -->
+<article class="flex flex-col justify-between bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl overflow-hidden">
+<div>
+<div class="aspect-[16/10] bg-[#20232B] border-b border-[#282B36] flex flex-col items-center justify-center p-6 text-center">
+<span class="material-symbols-outlined text-[28px] text-[#848B9E] mb-2" data-icon="hub">hub</span>
+<span class="font-mono-meta text-xs text-[#848B9E] tracking-tight">
+                Semantic Vector Index · Architecture Preview
+              </span>
+</div>
+<div class="p-6">
+<div class="flex items-start justify-between gap-3 mb-3">
+<h3 class="font-headline text-lg font-bold text-[#F4F5F8] leading-snug">
+                  AI-Powered Recommendation &amp; Semantic Search System
+                </h3>
+<span class="shrink-0 inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-mono-meta font-medium bg-violet-500/10 text-[#A78BFA] border border-violet-500/20">
+                  Experimental
+                </span>
+</div>
+<p class="text-sm text-[#A1A7B8] leading-relaxed mb-5">
+                [PLACEHOLDER: Verified description...]
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">
+                  [PLACEHOLDER: AI/ML Stack]
+                </span>
+</div>
+</div>
+</div>
+<div class="px-6 py-4 bg-[#20232B]/60 border-t border-[#282B36] flex items-center gap-5 text-sm font-medium">
+<a class="inline-flex items-center gap-1.5 text-[#A1A7B8] hover:text-[#60A5FA] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="code">code</span>
+              GitHub
+            </a>
+</div>
+</article>
+<!-- Card 3: E-Commerce Application -->
+<article class="flex flex-col justify-between bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl overflow-hidden">
+<div>
+<div class="aspect-[16/10] bg-[#20232B] overflow-hidden border-b border-[#282B36]">
+<img class="w-full h-full object-cover" data-alt="Minimalist modern e-commerce web storefront interface displayed on a clean light-mode canvas. Crisp product grid, white elevated cards with subtle 1px slate borders, clean sans-serif typography, and cobalt blue checkout accents. Bright editorial daylight aesthetic, high-key lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByt5NXHHFJmGqD8RYzpZ8TNNQow14P7QSfnyEo16km_j04hAHRAwl-XADTm8c19tSpndBGLGJ3ET9TX9A4hNG7dnQ7mtexOPUW84awAdwUumBoaGv09DRzK_Zx0H8UPVyxwvZxCw-Z0oZvZOJGVOiSoFYmWoirGYuoKXfbpadSeCTye5SRwbuP_EOk1_V8lkmsMUe54OrQpy5ZLnpB1JOYrqYtnUBswboPZ5C0Ai9GZzFj1cpXeGX0c0Wj9vuDzA"/>
+</div>
+<div class="p-6">
+<div class="flex items-start justify-between gap-3 mb-3">
+<h3 class="font-headline text-lg font-bold text-[#F4F5F8] leading-snug">
+                  E-Commerce Application
+                </h3>
+<span class="shrink-0 inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-mono-meta font-medium bg-teal-500/10 text-[#2DD4BF] border border-teal-500/20">
+                  Completed
+                </span>
+</div>
+<p class="text-sm text-[#A1A7B8] leading-relaxed mb-5">
+                [PLACEHOLDER: Verified description...]
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">Django</span>
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">JavaScript</span>
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">PostgreSQL</span>
+</div>
+</div>
+</div>
+<div class="px-6 py-4 bg-[#20232B]/60 border-t border-[#282B36] flex items-center gap-5 text-sm font-medium">
+<a class="inline-flex items-center gap-1.5 text-[#A1A7B8] hover:text-[#60A5FA] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="code">code</span>
+              GitHub
+            </a>
+<a class="inline-flex items-center gap-1.5 text-[#60A5FA] hover:underline" href="#" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="open_in_new">open_in_new</span>
+              Demo
+            </a>
+</div>
+</article>
+<!-- Card 4: Income and Expense Management Application -->
+<article class="flex flex-col justify-between bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl overflow-hidden">
+<div>
+<div class="aspect-[16/10] bg-[#20232B] border-b border-[#282B36] flex flex-col items-center justify-center p-6 text-center">
+<span class="material-symbols-outlined text-[28px] text-[#848B9E] mb-2" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-mono-meta text-xs text-[#848B9E] tracking-tight">
+                Desktop &amp; Ledger Architecture
+              </span>
+</div>
+<div class="p-6">
+<div class="flex items-start justify-between gap-3 mb-3">
+<h3 class="font-headline text-lg font-bold text-[#F4F5F8] leading-snug">
+                  Income and Expense Management Application
+                </h3>
+</div>
+<p class="text-sm text-[#A1A7B8] leading-relaxed mb-5">
+                [PLACEHOLDER: Verified description...]
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">C#</span>
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">.NET</span>
+</div>
+</div>
+</div>
+<div class="px-6 py-4 bg-[#20232B]/60 border-t border-[#282B36] flex items-center gap-5 text-sm font-medium">
+<a class="inline-flex items-center gap-1.5 text-[#A1A7B8] hover:text-[#60A5FA] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="code">code</span>
+              GitHub
+            </a>
+</div>
+</article>
+<!-- Card 5: React-Based Interactive Games -->
+<article class="flex flex-col justify-between bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl overflow-hidden md:col-span-2 lg:col-span-1">
+<div>
+<div class="aspect-[16/10] bg-[#20232B] overflow-hidden border-b border-[#282B36]">
+<img class="w-full h-full object-cover" data-alt="Minimalist browser-based interactive puzzle game interface in crisp editorial light mode. Clean geometric board layout on a pure white surface, subtle slate grid lines, and cobalt blue and teal interactive tiles. Modern flat UI aesthetic, bright studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIv3pFKi-y2vB_G8JLcRgCQX8fVTRFVdjn9nBO_5ggRFDofdop6FQlY5h_slS2yYsXruPEwYcr1h2l5YvJ1XN4bZrgPdofeZjcBQTZP9t-K8uetQW3CUFvXnS5T9NiEJVKI6uVzMMUtMi5Vs6oh-cOK2WN0EkqX0u4pewfkg3KGGoOHm2SjjmUvLxkKCF_hsZLD3VLFYYaF-gSxy5w_Kj6S07zpSlu9LPX9qmYSXWjRICMHWwPHn5vHZ6eProg2g"/>
+</div>
+<div class="p-6">
+<div class="flex items-start justify-between gap-3 mb-3">
+<h3 class="font-headline text-lg font-bold text-[#F4F5F8] leading-snug">
+                  React-Based Interactive Games
+                </h3>
+<span class="shrink-0 inline-flex items-center px-2.5 py-0.5 rounded-md text-xs font-mono-meta font-medium bg-teal-500/10 text-[#2DD4BF] border border-teal-500/20">
+                  Completed
+                </span>
+</div>
+<p class="text-sm text-[#A1A7B8] leading-relaxed mb-5">
+                [PLACEHOLDER: Verified description...]
+              </p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">React</span>
+<span class="px-2.5 py-1 text-xs font-mono-meta bg-[#20232B] text-[#A1A7B8] border border-[#282B36] rounded-md">[PLACEHOLDER: TS/JS]</span>
+</div>
+</div>
+</div>
+<div class="px-6 py-4 bg-[#20232B]/60 border-t border-[#282B36] flex items-center gap-5 text-sm font-medium">
+<a class="inline-flex items-center gap-1.5 text-[#60A5FA] hover:underline" href="#" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="open_in_new">open_in_new</span>
+              Live Demo
+            </a>
+<a class="inline-flex items-center gap-1.5 text-[#A1A7B8] hover:text-[#60A5FA] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[17px]" data-icon="code">code</span>
+              GitHub
+            </a>
+</div>
+</article>
+</div>
+</section>
+<hr class="border-t border-[#282B36]"/>
+<!-- Section 4: Skills -->
+<section class="py-20 md:py-24 scroll-mt-16" id="skills">
+<div class="flex items-center gap-3 mb-10">
+<span class="font-mono-meta text-xs font-medium text-[#848B9E]">03</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-[#F4F5F8]">Skills</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Group 1: Programming Languages -->
+<div class="bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl p-5">
+<h3 class="font-mono-meta text-xs font-medium uppercase tracking-wider text-[#848B9E] mb-4">
+            Programming Languages
+          </h3>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#60A5FA]" data-icon="terminal">terminal</span>
+              Python
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#60A5FA]" data-icon="code">code</span>
+              C#
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#60A5FA]" data-icon="javascript">javascript</span>
+              JavaScript
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#A1A7B8] col-span-2">
+<span class="material-symbols-outlined text-[18px] text-[#848B9E]" data-icon="add_circle">add_circle</span>
+              [PLACEHOLDER: Verified Skills]
+            </div>
+</div>
+</div>
+<!-- Group 2: Frameworks & Libraries -->
+<div class="bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl p-5">
+<h3 class="font-mono-meta text-xs font-medium uppercase tracking-wider text-[#848B9E] mb-4">
+            Frameworks &amp; Libraries
+          </h3>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#2DD4BF]" data-icon="layers">layers</span>
+              Django
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#2DD4BF]" data-icon="widgets">widgets</span>
+              .NET
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#2DD4BF]" data-icon="web">web</span>
+              React
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#A1A7B8] col-span-2">
+<span class="material-symbols-outlined text-[18px] text-[#848B9E]" data-icon="add_circle">add_circle</span>
+              [PLACEHOLDER: Verified Skills]
+            </div>
+</div>
+</div>
+<!-- Group 3: Databases -->
+<div class="bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl p-5">
+<h3 class="font-mono-meta text-xs font-medium uppercase tracking-wider text-[#848B9E] mb-4">
+            Databases
+          </h3>
+<div class="grid grid-cols-1 gap-2.5">
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#60A5FA]" data-icon="database">database</span>
+              PostgreSQL
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#A1A7B8]">
+<span class="material-symbols-outlined text-[18px] text-[#848B9E]" data-icon="add_circle">add_circle</span>
+              [PLACEHOLDER: Verified Skills]
+            </div>
+</div>
+</div>
+<!-- Group 4: AI & Core Technologies -->
+<div class="bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl p-5">
+<h3 class="font-mono-meta text-xs font-medium uppercase tracking-wider text-[#848B9E] mb-4">
+            AI &amp; Core Technologies
+          </h3>
+<div class="grid grid-cols-1 gap-2.5">
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#A1A7B8]">
+<span class="material-symbols-outlined text-[18px] text-[#2DD4BF]" data-icon="psychology">psychology</span>
+              [PLACEHOLDER: Verified Skills]
+            </div>
+</div>
+</div>
+<!-- Group 5: Tools & Platforms -->
+<div class="bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl p-5 md:col-span-2 lg:col-span-2">
+<h3 class="font-mono-meta text-xs font-medium uppercase tracking-wider text-[#848B9E] mb-4">
+            Tools &amp; Platforms
+          </h3>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#F4F5F8]">
+<span class="material-symbols-outlined text-[18px] text-[#A1A7B8]" data-icon="commit">commit</span>
+              Git
+            </div>
+<div class="flex items-center gap-2.5 px-3 py-2 bg-[#20232B] border border-[#282B36] rounded-lg text-sm font-medium text-[#A1A7B8] sm:col-span-2">
+<span class="material-symbols-outlined text-[18px] text-[#848B9E]" data-icon="add_circle">add_circle</span>
+              [PLACEHOLDER: Verified Skills]
+            </div>
+</div>
+</div>
+</div>
+</section>
+<hr class="border-t border-[#282B36]"/>
+<!-- Section 5: Contact -->
+<section class="py-20 md:py-24 scroll-mt-16" id="contact">
+<div class="flex items-center gap-3 mb-6">
+<span class="font-mono-meta text-xs font-medium text-[#848B9E]">04</span>
+<h2 class="font-headline text-2xl sm:text-3xl font-bold text-[#F4F5F8]">Contact</h2>
+</div>
+<div class="max-w-2xl mb-10">
+<p class="text-[#A1A7B8] leading-relaxed mb-6">
+          Open to software engineering roles, AI research collaborations, and select full-stack projects. Feel free to reach out directly.
+        </p>
+<div class="flex flex-wrap items-center gap-3">
+<a class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#3B82F6] rounded-lg hover:bg-blue-500 transition-colors active:scale-95 duration-150" href="mailto:[PLACEHOLDER: email@example.com]">
+<span class="material-symbols-outlined text-[18px]" data-icon="mail">mail</span>
+            Send Email
+          </a>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-[#F4F5F8] bg-[#181A20] border border-[#282B36] rounded-lg hover:border-[#3B4259] transition-colors active:scale-95 duration-150" data-email="[PLACEHOLDER: email@example.com]" id="copy-email-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span>
+<span id="copy-email-label">Copy Email</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl">
+<a class="group flex items-center justify-between p-5 bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl hover:border-[#3B4259] transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3.5">
+<span class="material-symbols-outlined text-[22px] text-[#A1A7B8]" data-icon="code">code</span>
+<div>
+<p class="font-headline font-bold text-sm text-[#F4F5F8]">GitHub</p>
+<p class="text-xs text-[#848B9E]">View repositories &amp; code</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#848B9E] group-hover:text-[#F4F5F8] transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</a>
+<a class="group flex items-center justify-between p-5 bg-[#181A20] border border-[#282B36] shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-xl hover:border-[#3B4259] transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3.5">
+<span class="material-symbols-outlined text-[22px] text-[#60A5FA]" data-icon="work">work</span>
+<div>
+<p class="font-headline font-bold text-sm text-[#F4F5F8]">LinkedIn</p>
+<p class="text-xs text-[#848B9E]">Connect professionally</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-[#848B9E] group-hover:text-[#F4F5F8] transition-colors" data-icon="arrow_outward">arrow_outward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Minimal Footer -->
+<footer class="w-full bg-[#111216] border-t border-[#282B36]">
+<div class="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="text-sm text-[#848B9E]">
+        © 2025 Developer Portfolio. Editorial Minimalism.
+      </p>
+<div class="flex items-center gap-6 text-sm font-medium">
+<a class="text-[#848B9E] hover:text-[#F4F5F8] transition-colors active:opacity-80 duration-150" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-[#848B9E] hover:text-[#F4F5F8] transition-colors active:opacity-80 duration-150" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-[#848B9E] hover:text-[#F4F5F8] transition-colors active:opacity-80 duration-150" href="mailto:[PLACEHOLDER: email@example.com]">Email</a>
+</div>
+</div>
+</footer>
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlEl = document.documentElement;
+    const themeIcon = themeToggle.querySelector('.material-symbols-outlined');
+
+    themeToggle.addEventListener('click', () => {
+      htmlEl.classList.toggle('dark');
+      const isDark = htmlEl.classList.contains('dark');
+      themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Toggle dark mode');
+      themeToggle.setAttribute('title', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    });
+
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyLabel = document.getElementById('copy-email-label');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        const email = copyBtn.getAttribute('data-email');
+        if (navigator.clipboard && email) {
+          navigator.clipboard.writeText(email).then(() => {
+            copyLabel.textContent = 'Copied!';
+            setTimeout(() => {
+              copyLabel.textContent = 'Copy Email';
+            }, 2000);
+          });
+        }
+      });
+    }
+  </script>
+</body></html>

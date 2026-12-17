@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paulus Shewamare — Software Engineer | Backend, Full-Stack &amp; Applied AI</title>
+    <meta
+      name="description"
+      content="Portfolio of Paulus Shewamare, a Software Engineering student at HiLCoE focusing on backend development, full-stack web applications, and applied AI/ML."
+    />
+    <!-- [PLACEHOLDER: Update canonical URL, og:url, and og:image after OQ-007 hosting/domain confirmation] -->
+    <link rel="canonical" href="https://example.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Paulus Shewamare — Software Engineer | Backend, Full-Stack &amp; Applied AI" />
+    <meta
+      property="og:description"
+      content="Portfolio of Paulus Shewamare, a Software Engineering student at HiLCoE focusing on backend development, full-stack web applications, and applied AI/ML."
+    />
+    <meta property="og:url" content="https://example.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Paulus Shewamare — Software Engineer | Backend, Full-Stack &amp; Applied AI" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Paulus Shewamare, a Software Engineering student at HiLCoE focusing on backend development, full-stack web applications, and applied AI/ML."
+    />
+    <meta name="theme-color" content="#F8F7F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B0E11" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        // Temporary fallback kept in sync with src/config/theme.ts (unresolved OQ-008).
+        var DEFAULT_THEME_FALLBACK = 'dark';
+        var storageKey = 'theme';
+        var theme = DEFAULT_THEME_FALLBACK;
+        try {
+          var saved = window.localStorage.getItem(storageKey);
+          if (saved === 'light' || saved === 'dark') {
+            theme = saved;
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark';
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            theme = 'light';
+          }
+        } catch (e) {
+          theme = DEFAULT_THEME_FALLBACK;
+        }
+        var root = document.documentElement;
+        if (theme === 'dark') {
+          root.classList.add('dark');
+        } else {
+          root.classList.remove('dark');
+        }
+        root.dataset.theme = theme;
+        root.style.colorScheme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
