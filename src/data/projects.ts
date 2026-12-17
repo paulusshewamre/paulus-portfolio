@@ -24,6 +24,10 @@ export const projects: ProjectItem[] = [
       'Cloudflare R2',
     ],
     fallbackLabel: 'NO PREVIEW · CROWDLINE',
+    image: {
+      src: '/images/projects/crowdline.webp',
+      alt: 'Crowdline event ticketing web application showing the public event discovery interface',
+    },
     repoUrl: 'https://github.com/paulusshewamre/paulus-portfolio',
     demoUrl: 'https://crowdlineticketingsystem.vercel.app/',
   },
